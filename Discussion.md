@@ -1,24 +1,24 @@
 # 2016/08/30
 ## Noh
 ### Component
-- Add `set_reward` method to base class
+- [ ] Add `set_reward` method to base class
 
 > By default, the `set_reward` method will buffer the reward values into an array.
 
-- Modify `save` method to wrap serialization
-- Add `load` static method to wrap deserialization
+- [x] Modify `save` method to wrap serialization
+- [x] Add `load` static method to wrap deserialization
 
 ### Circuit
-- Modify Circuit subclass constructors to match Circuit
-- Add `create` class method to Circuit subclasses
+- [x] Modify Circuit subclass constructors to match Circuit
+- [x] Add `create` class method to Circuit subclasses
 
 > The `create` class method should be implemented to construct the circuit using hyperparameters given as arguments.
 
-- Add `save` method to wrap serialization
-- Add `load` static  method to wrap deserialization
+- [x] Add `save` method to wrap serialization
+- [x] Add `load` static  method to wrap deserialization
 
 ### Environment
-- Add `exec`, `train` methods to all Environments
+- [ ] Add `exec`, `train` methods to all Environments
 
 > `exec` serves as a data generation routine with the follwing form:
 >
