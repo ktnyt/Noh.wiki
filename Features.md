@@ -1,5 +1,5 @@
 # Overview
-## Core
+## Noh
 ### Component
 Hoge
 
