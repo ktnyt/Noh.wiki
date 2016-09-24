@@ -1,3 +1,8 @@
+# 2016/9/24
+## Noh
+### Circuit
+- [ ] Add `__getattr__` which calls the `__getattr__` from `Planner`
+
 # 2016/08/30
 ## Noh
 ### Component
