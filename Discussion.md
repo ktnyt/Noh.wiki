@@ -1,7 +1,7 @@
 # 2016/9/24
 ## Noh
 ### Circuit
-- [ ] Add `__getattr__` which calls the `__getattr__` from Planner
+- [ ] Add `__getattr__` which attempts to get a rule from Planner
 
 ### Others
 - [ ] Add integration with gazebo
